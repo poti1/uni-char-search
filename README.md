@@ -45,3 +45,10 @@ U+00322B  PARENTHESIZED IDEOGRAPH FIRE
 U+01F525  FIRE
 U+01F692  FIRE ENGINE
 ```
+
+## Demo
+
+### Search for fire:
+
+![Search example](demo/search-fire.png)
+
